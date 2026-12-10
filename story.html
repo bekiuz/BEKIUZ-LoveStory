@@ -1,41 +1,100 @@
 <!doctype html>
 <html lang="uz">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#17132f">
-<title>Senga kichik bir taklifim bor ♡</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090817"><meta name="description" content="Oqila uchun yulduzlar ostida tayyorlangan kichik sovg'a.">
+<title>For Oqila ♡</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#17132f;--panel:#292447;--pink:#f4a6c5;--soft:#d9cce8;--muted:#a99fbd;--gold:#f4cb91}
-*{box-sizing:border-box}body{margin:0;min-height:100svh;color:#fff;font-family:'DM Sans',sans-serif;background:radial-gradient(ellipse at 50% 5%,#4a3b70 0,transparent 43%),linear-gradient(160deg,#17132f,#292454 70%,#1a173b);overflow-x:hidden}
-#stars{position:fixed;inset:0;pointer-events:none;overflow:hidden}.star{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;opacity:.65;animation:twinkle 3s ease-in-out infinite alternate}@keyframes twinkle{to{opacity:.15;transform:scale(.6)}}
-.shell{min-height:100svh;display:grid;place-items:center;padding:28px 16px;position:relative}.progress{position:absolute;top:24px;left:50%;transform:translateX(-50%);width:min(440px,calc(100% - 44px));height:4px;border-radius:8px;background:#ffffff20;overflow:hidden}.progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,#f2a1c5,#e8c2a0);transition:width .45s}
-.card{width:min(440px,100%);min-height:590px;border:1px solid #ffffff1c;border-radius:25px;padding:26px 25px 24px;background:linear-gradient(150deg,#ffffff13,#ffffff07);box-shadow:0 28px 90px #09071b80;backdrop-filter:blur(13px);display:flex;flex-direction:column;align-items:center;text-align:center;position:relative;overflow:hidden;animation:appear .45s ease both}
-@keyframes appear{from{opacity:0;transform:translateY(13px) scale(.985)}to{opacity:1;transform:none}}
-.ornament{font-size:22px;letter-spacing:12px;color:#f4c2d7;margin:13px 0 18px}.art{width:148px;height:130px;display:grid;place-items:center;font-size:75px;filter:drop-shadow(0 10px 20px #08061670);margin:8px auto 20px}.eyebrow{font-size:10px;letter-spacing:2.8px;color:var(--pink);text-transform:uppercase;margin:4px 0 13px}.heading{font:600 clamp(27px,7vw,34px)/1.22 'Playfair Display',serif;margin:0 0 12px;max-width:340px}.copy{font-size:13px;line-height:1.8;color:var(--soft);max-width:330px;margin:0 auto 22px}.name{color:#f7bfd5}.buttons{width:100%;display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:16px}.btn{border:0;border-radius:99px;padding:13px 22px;min-width:116px;background:linear-gradient(110deg,#f6abc8,#e8b4d0);color:#36233f;font:700 13px 'DM Sans';cursor:pointer;box-shadow:0 8px 22px #f1a5c52b;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.06)}.btn.alt{background:#ffffff10;color:#f4eafa;border:1px solid #ffffff25;box-shadow:none}.btn.gold{background:linear-gradient(110deg,#f5d39c,#e7b9ce)}.choice-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;width:100%;margin:3px 0 15px}.choice{border:1px solid #ffffff25;background:#ffffff0b;border-radius:14px;padding:14px 8px;color:#f4eafa;cursor:pointer;font:500 12px 'DM Sans';transition:.2s}.choice span{display:block;font-size:24px;margin-bottom:7px}.choice.selected,.choice:hover{border-color:#f2a7c8;background:#f2a7c81c}.field{width:100%;text-align:left;margin:5px 0 12px}.field label{display:block;color:#d9cce8;font-size:11px;margin:0 0 7px 3px}.field input,.field textarea{width:100%;padding:12px 13px;border-radius:11px;border:1px solid #ffffff25;background:#17132f;color:white;font:13px 'DM Sans';outline:none}.field input:focus,.field textarea:focus{border-color:#f2a7c8}.field textarea{resize:vertical;min-height:75px}.tiny{font-size:10px;color:#a99fbd;margin-top:12px}.result{font:600 25px 'Playfair Display';color:#f5c1d8;margin:10px 0}.hidden{display:none!important}.footer{font-size:9px;letter-spacing:2px;color:#8e86a7;margin-top:20px}.photo{width:100%;height:170px;border-radius:15px;object-fit:cover;margin:0 0 18px;border:1px solid #ffffff20}
-@media(max-width:390px){.card{padding:21px 17px;min-height:570px}.art{height:105px;font-size:65px}.heading{font-size:27px}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
-</style></head>
-<body><div id="stars"></div><main class="shell"><div class="progress"><span id="bar"></span></div><section class="card" id="card" aria-live="polite"></section></main>
+:root{--pink:#ff8fbd;--rose:#ff5f9e;--gold:#ffe0a6}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:#080715;color:#fff;font-family:'DM Sans',sans-serif}
+body{min-height:100svh;overflow:hidden;background:radial-gradient(ellipse at 50% 48%,#292044 0,#121026 42%,#080715 78%)}
+#sky{position:fixed;inset:0;overflow:hidden;pointer-events:none}
+.star{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;box-shadow:0 0 8px #fff;animation:twinkle var(--dur) ease-in-out infinite alternate;opacity:var(--op)}
+@keyframes twinkle{to{opacity:.12;transform:scale(.55)}}
+.nebula{position:absolute;width:48vw;height:48vw;min-width:280px;min-height:280px;border-radius:50%;filter:blur(75px);opacity:.16;background:#a13c83;left:50%;top:48%;transform:translate(-50%,-50%)}
+.scene{position:relative;z-index:1;min-height:100svh;display:grid;place-items:center;padding:25px 18px}
+.panel{width:min(460px,100%);min-height:540px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:34px 24px;border:1px solid #ffffff20;border-radius:28px;background:linear-gradient(145deg,#ffffff12,#ffffff05);box-shadow:0 30px 100px #0008,inset 0 1px #ffffff12;backdrop-filter:blur(14px);position:relative;overflow:hidden}
+.panel:before{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 20%,#ffffff08 48%,transparent 72%);transform:translateX(-100%);animation:shine 7s ease-in-out infinite}
+@keyframes shine{0%,65%{transform:translateX(-100%)}85%,100%{transform:translateX(100%)}}
+.kicker{font-size:10px;letter-spacing:4px;color:#f7b4d0;text-transform:uppercase;margin-bottom:28px}
+.envelope-wrap{width:210px;height:165px;display:grid;place-items:center;margin:8px auto 28px;filter:drop-shadow(0 18px 30px #0008);cursor:pointer;transition:transform .5s}
+.envelope-wrap:hover{transform:translateY(-5px) scale(1.025)}
+.envelope{width:190px;height:125px;position:relative;border-radius:8px;background:linear-gradient(145deg,#f4c4d8,#bd7dba);box-shadow:0 0 36px #ff80ba40;overflow:visible}
+.envelope:before,.envelope:after{content:"";position:absolute;bottom:0;width:0;height:0;border-style:solid;z-index:2}
+.envelope:before{left:0;border-width:0 95px 72px 0;border-color:transparent #d995c3 transparent transparent}
+.envelope:after{right:0;border-width:0 0 72px 95px;border-color:transparent transparent transparent #e9acd0}
+.flap{position:absolute;left:0;top:0;width:0;height:0;border-left:95px solid transparent;border-right:95px solid transparent;border-top:78px solid #ffe0ed;transform-origin:top;transition:transform .9s cubic-bezier(.2,.8,.2,1);z-index:4;filter:drop-shadow(0 3px 3px #713b6840)}
+.letter{position:absolute;left:15px;right:15px;bottom:8px;height:90px;border-radius:5px;background:#fff2f8;color:#8b456e;display:grid;place-items:center;font:600 13px 'Playfair Display';letter-spacing:2px;transition:transform .9s .15s;z-index:1}
+.seal{position:absolute;z-index:5;left:50%;top:48%;transform:translate(-50%,-50%);width:35px;height:35px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#ff9cc5,#c64b89);color:white;box-shadow:0 3px 12px #8d326e70;font-size:17px;transition:opacity .3s}
+.open .flap{transform:rotateX(180deg);z-index:0}
+.open .letter{transform:translateY(-68px);z-index:3}
+.open .seal{opacity:0}
+h1{font:500 clamp(40px,10vw,56px)/1.12 'Playfair Display',serif;margin:0 0 12px}
+.subtitle{max-width:310px;color:#d4c7df;font-size:13px;line-height:1.9;margin:0 auto}
+.action{border:1px solid #ffc1db80;border-radius:99px;padding:13px 25px;margin-top:30px;color:#fff;background:linear-gradient(110deg,#d85e9a,#a64d91);font:600 12px 'DM Sans';letter-spacing:.5px;cursor:pointer;box-shadow:0 10px 30px #d85e9a38;transition:.25s}
+.action:hover{transform:translateY(-3px);box-shadow:0 14px 35px #d85e9a60}
+.hint{font-size:10px;color:#a99bb8;margin-top:17px;letter-spacing:1px}
+.reveal{display:none;animation:reveal .9s ease both}
+@keyframes reveal{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
+.rose{width:180px;height:190px;position:relative;margin:0 auto 8px;filter:drop-shadow(0 15px 22px #ff4e9a30);animation:roseFloat 4s ease-in-out infinite}
+@keyframes roseFloat{50%{transform:translateY(-8px)}}
+.stem{position:absolute;width:5px;height:95px;background:linear-gradient(90deg,#246b50,#64b77b);left:88px;top:79px;border-radius:8px;transform:rotate(3deg)}
+.leaf{position:absolute;width:43px;height:20px;background:linear-gradient(135deg,#78c98b,#236b50);border-radius:100% 0 100% 0;top:123px;left:51px;transform:rotate(22deg)}
+.leaf.two{left:91px;top:143px;transform:rotate(195deg) scale(.9)}
+.bloom{position:absolute;left:49px;top:15px;width:82px;height:78px}
+.petal{position:absolute;width:43px;height:54px;background:linear-gradient(145deg,#ffb0ce,#e83e86 72%,#a92562);border-radius:65% 65% 45% 45%;box-shadow:inset -5px -5px 10px #8f174b38}
+.p1{left:20px;top:0;transform:rotate(0)}
+.p2{left:0;top:15px;transform:rotate(-48deg)}
+.p3{left:39px;top:15px;transform:rotate(48deg)}
+.p4{left:8px;top:29px;transform:rotate(-22deg);background:linear-gradient(145deg,#ff9bc3,#d92c78)}
+.p5{left:30px;top:29px;transform:rotate(22deg);background:linear-gradient(145deg,#ff9bc3,#d92c78)}
+.core{position:absolute;left:26px;top:28px;width:31px;height:36px;border-radius:50%;background:linear-gradient(140deg,#ffb4d1,#a81758);box-shadow:inset -4px -4px 8px #7b1647}
+.script{font:400 clamp(56px,13vw,76px)/1.1 'Great Vibes',cursive;color:#ffb1d0;text-shadow:0 0 24px #ff4e9a80,0 0 55px #ff4e9a40;margin:2px 0 15px}
+.final-copy{font:500 13px/1.9 'DM Sans';color:#d8c9df;max-width:300px;margin:0 auto}
+.spark{position:absolute;left:50%;top:42%;font-size:14px;color:#ffd3e5;pointer-events:none;animation:burst 1.7s ease-out forwards}
+@keyframes burst{0%{opacity:0;transform:translate(0,0) scale(.4)}20%{opacity:1}100%{opacity:0;transform:translate(var(--x),var(--y)) scale(1.2)}}
+.bottom{position:fixed;bottom:18px;left:0;right:0;text-align:center;font-size:9px;letter-spacing:2px;color:#82758f;z-index:2}
+@media(max-width:420px){.panel{min-height:500px;padding:27px 18px}.envelope-wrap{transform:scale(.9);margin:0 auto 20px}.rose{transform:scale(.9);margin-bottom:0}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<div id="sky"><div class="nebula"></div></div>
+<main class="scene"><section class="panel" id="panel">
+<div class="intro" id="intro">
+<div class="kicker">✦  A LITTLE SURPRISE FOR YOU  ✦</div>
+<div class="envelope-wrap" id="envelope" role="button" tabindex="0" aria-label="Konvertni ochish">
+<div class="envelope"><div class="letter">FOR YOU</div><div class="flap"></div><div class="seal">♡</div></div>
+</div>
+<h1 style="font-size:30px">Senga kichik sovg‘am bor</h1>
+<p class="subtitle">Bu maktub aynan sen uchun tayyorlandi. Uni ochishga tayyormisan?</p>
+<button class="action" id="openBtn">Konvertni ochish ♡</button>
+<div class="hint">USTIGA BOS VA MO‘JIZANI KO‘R</div>
+</div>
+<div class="reveal" id="reveal" aria-live="polite">
+<div class="kicker">✦  JUST FOR YOU  ✦</div>
+<div class="rose" aria-label="Pushti atirgul">
+<div class="stem"></div><div class="leaf"></div><div class="leaf two"></div>
+<div class="bloom"><i class="petal p1"></i><i class="petal p2"></i><i class="petal p3"></i><i class="petal p4"></i><i class="petal p5"></i><i class="core"></i></div>
+</div>
+<div class="script">Oqila</div>
+<p class="final-copy">Ba’zi insonlarga oddiy so‘zlar kamlik qiladi.<br>Shu kichik atirgul senga atalgan. ♡</p>
+<button class="action" id="againBtn">Yana bir bor ko‘rish</button>
+</div>
+</section></main>
+<div class="bottom">MADE WITH CARE · BEKIUZ</div>
 <script>
-const q=new URLSearchParams(location.search),get=(k,d='')=>q.get(k)||d;
-const data={from:get('from','BEKIUZ'),to:get('to','Oqila'),occasion:get('occasion','Yangi yil'),date:get('date'),place:get('place'),note:get('note')};
-const steps=['intro','ready','ask','confirm','when','where','watch','finish'];let step=0,answers={date:'',time:'',place:'',watch:'',gift:''};
-const card=document.getElementById('card'),bar=document.getElementById('bar');
-for(let i=0;i<75;i++){const s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=Math.random()*3+'s';s.style.opacity=.15+Math.random()*.65;document.getElementById('stars').append(s)}
-function btn(label,fn,cls=''){const b=document.createElement('button');b.className='btn '+cls;b.textContent=label;b.onclick=fn;return b}
-function base(emoji,eyebrow,title,copy){card.innerHTML='';const ornament=document.createElement('div');ornament.className='ornament';ornament.textContent='✦  ♡  ✦';card.append(ornament);const art=document.createElement('div');art.className='art';art.textContent=emoji;card.append(art);const e=document.createElement('div');e.className='eyebrow';e.textContent=eyebrow;card.append(e);const h=document.createElement('h1');h.className='heading';h.textContent=title;card.append(h);const p=document.createElement('p');p.className='copy';p.textContent=copy;card.append(p);const foot=document.createElement('div');foot.className='footer';foot.textContent='MADE WITH CARE  ·  BEKIUZ';card.append(foot);bar.style.width=(step/(steps.length-1)*100)+'%'}
-function controls(...items){const box=document.createElement('div');box.className='buttons';items.forEach(x=>box.append(x));card.insertBefore(box,card.querySelector('.footer'))}
-function selectStep(key,options){const grid=document.createElement('div');grid.className='choice-grid';options.forEach(([emoji,label])=>{const b=document.createElement('button');b.className='choice'+(answers[key]===label?' selected':'');b.innerHTML='<span>'+emoji+'</span>'+label;b.onclick=()=>{answers[key]=label;grid.querySelectorAll('.choice').forEach(x=>x.classList.remove('selected'));b.classList.add('selected')};grid.append(b)});card.insertBefore(grid,card.querySelector('.footer'))}
-function render(){step=Math.max(0,Math.min(step,steps.length-1));
-if(step===0){base('🌙','SENGA KICHIK BIR TAKLIFIM BOR',data.to+', bir daqiqa vaqting bormi?',data.from+' senga aytmoqchi bo‘lgan gapim bor. Shoshilma, hammasini oxirigacha ko‘r.');controls(btn('Boshladik ♡',()=>{step++;render()}));}
-if(step===1){base('🌟','UNI KECHASI UXLATMAYDIGAN TAKLIF', 'Bir kichik sarguzashtga tayyormisan?','Bu oddiy savol emas. Javobing men uchun juda qadrli bo‘ladi.');controls(btn('Ha, tayyorman',()=>{step++;render()}),btn('Hozir emas',()=>{base('🌷','TUSHUNDIM','Javobingni hurmat qilaman.','Qachon tayyor bo‘lsang, taklifnomani yana ko‘rishing mumkin.');controls(btn('Yakunlash',()=>{location.href='index.html'}))},'alt'))}
-if(step===2){base('🧸','ENG MUHIM SAVOL',''+data.to+', '+data.occasion.toLowerCase()+'ni men bilan kutasanmi?','Birga chiroyli xotira yaratishni juda istardim.');controls(btn('Ha ♡',()=>{step++;render()}),btn('Yo‘q',()=>{base('🌷','JAVOBING UCHUN RAHMAT','Tushundim, '+data.to+'.','Taklifimni ko‘rib chiqqaning uchun rahmat. Qaroringni hurmat qilaman.');controls(btn('Yakunlash',()=>{location.href='index.html'}))},'alt'))}
-if(step===3){base('💌','ISHONCH HOSIL QILAYLIK','Rostdan ham “Ha” dedingmi?','Bu javobingni esdalik qilib saqlab qo‘ysam maylimi?');controls(btn('Ha, albatta ♡',()=>{step++;render()}))}
-if(step===4){base('🗓️','QACHON UCHRASHAMIZ?','Qaysi kun senga qulay?','O‘sha kunni kutishning o‘ziyoq yoqimli bo‘ladi.');const f=document.createElement('div');f.className='field';f.innerHTML='<label>Uchrashuv sanasi</label><input id="meetDate" type="date" min="'+new Date().toISOString().slice(0,10)+'"><label style="margin-top:10px">Vaqt</label><input id="meetTime" type="time">';card.insertBefore(f,card.querySelector('.footer'));controls(btn('Davom etish →',()=>{answers.date=document.getElementById('meetDate').value;answers.time=document.getElementById('meetTime').value;if(!answers.date){alert('Sanani tanla ♡');return}step++;render()}))}
-if(step===5){base('📍','UCHRASHUV JOYI','Qayerda ko‘rishamiz?','O‘zingga yoqqan joyni tanla yoki o‘z taklifingni yoz.');selectStep('place',[['☕','Shinam kafe'],['🌃','Shahar chiroqlari'],['🌳','Sayr bog‘i'],['🎡','Ko‘ngilochar joy']]);const f=document.createElement('div');f.className='field';f.innerHTML='<label>Boshqa taklif (ixtiyoriy)</label><input id="customPlace" placeholder="Masalan, sevimli joyimiz...">';card.insertBefore(f,card.querySelector('.footer'));controls(btn('Keyingi →',()=>{answers.place=document.getElementById('customPlace').value.trim()||answers.place;if(!answers.place){alert('Bir joyni tanla ♡');return}step++;render()}))}
-if(step===6){base('🍿','BIRGA NIMA QILAMIZ?','Nima ko‘ramiz yoki qilamiz?','Kechamiz yanada esda qolarli bo‘lishi uchun birini tanla.');selectStep('watch',[['🎬','Romantik film'],['😂','Komediya'],['✨','Shahar bo‘ylab sayr'],['🎮','O‘yin va kulgu']]);selectStep('gift',[['🌹','Gul'],['🧸','Yumshoq ayiqcha'],['🍫','Shirinlik'],['💌','Samimiy maktub']]);controls(btn('Taklifni ko‘rish ♡',()=>{if(!answers.watch||!answers.gift){alert('Ikkala bo‘limdan ham bittadan tanla ♡');return}step++;render()}))}
-if(step===7){base('💖','KELISHDIKMI?','Bu kunni intiqlik bilan kutaman, '+data.to+'!','');const summary=document.createElement('div');summary.className='copy';summary.style.cssText='border:1px solid #ffffff22;background:#ffffff0a;border-radius:15px;padding:15px;width:100%;text-align:left';const summaryTitle=document.createElement('strong');summaryTitle.textContent='♡ Bizning rejamiz';summary.append(summaryTitle);const details=[data.from+' → '+data.to,data.occasion,data.date,data.place,answers.date,answers.time,answers.place,answers.watch,answers.gift].filter(Boolean);const detailText=document.createElement('p');detailText.style.cssText='margin:9px 0 0;line-height:1.8';detailText.textContent=details.join(' · ');summary.append(detailText);card.insertBefore(summary,card.querySelector('.footer'));const note=document.createElement('p');note.className='copy';note.textContent=data.note||'Eng chiroyli xotiralar hali oldinda. ♡';card.insertBefore(note,card.querySelector('.footer'));controls(btn('Ulashish ↗',share),btn('Boshidan ko‘rish',()=>{step=0;answers={date:'',time:'',place:'',watch:'',gift:''};render()},'alt'))}
-}
-async function share(){const text='Men bilan '+data.occasion+'ni kutishga rozilik berding! ♡';try{if(navigator.share)await navigator.share({title:'Senga taklifim bor ♡',text,url:location.href});else{await navigator.clipboard.writeText(location.href);alert('Taklifnoma havolasi nusxalandi!')}}catch(e){if(e.name!=='AbortError')prompt('Havolani nusxala:',location.href)}}
-render();
-</script></body></html>
+const sky=document.getElementById('sky');
+for(let i=0;i<125;i++){const s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.setProperty('--dur',(2+Math.random()*4)+'s');s.style.setProperty('--op',(.25+Math.random()*.7));s.style.transform='scale('+(0.5+Math.random()*1.3)+')';sky.append(s)}
+const panel=document.getElementById('panel'),envelope=document.getElementById('envelope');
+function reveal(){if(panel.classList.contains('open'))return;panel.classList.add('open');setTimeout(()=>{document.getElementById('intro').style.display='none';const r=document.getElementById('reveal');r.style.display='block';burst();},1050)}
+function burst(){for(let i=0;i<24;i++){const s=document.createElement('span');s.className='spark';s.textContent=i%3===0?'♡':'✦';s.style.setProperty('--x',(Math.random()*340-170)+'px');s.style.setProperty('--y',(Math.random()*-260-30)+'px');panel.append(s);setTimeout(()=>s.remove(),1800)}}
+document.getElementById('openBtn').addEventListener('click',reveal);
+envelope.addEventListener('click',reveal);
+envelope.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();reveal()}});
+document.getElementById('againBtn').addEventListener('click',()=>{panel.classList.remove('open');document.getElementById('reveal').style.display='none';document.getElementById('intro').style.display='block';});
+</script>
+</body></html>
